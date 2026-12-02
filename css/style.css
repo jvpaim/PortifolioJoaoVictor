@@ -360,3 +360,12 @@ h1, h2, h3 { color: var(--paim-navy); line-height: 1.15; letter-spacing: -0.02em
 .reveal { opacity: 0; transform: translateY(16px); transition: opacity .6s ease, transform .6s ease; }
 .reveal.is-visible { opacity: 1; transform: none; }
 @media (prefers-reduced-motion: reduce) { .reveal { opacity: 1; transform: none; transition: none; } }
+
+/* Card de chamada dentro da grade de serviços */
+.service--cta {
+  display: flex; flex-direction: column; justify-content: center; gap: 16px; border: 0;
+  background: radial-gradient(400px 300px at 100% 0%, rgba(45, 123, 255, .45), transparent 70%), var(--paim-navy);
+}
+.service--cta h3 { color: #fff; margin: 0; }
+.service--cta > p { color: rgba(255, 255, 255, .8); margin: 0; }
+.service--cta .btn { align-self: flex-start; }
