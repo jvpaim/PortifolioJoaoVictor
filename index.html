@@ -1,298 +1,431 @@
 <!DOCTYPE html>
-<html lang="pt-br">
+<html lang="pt-BR">
 
 <head>
-    <meta charset="UTF-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
 
-    <title>João Victor Silva</title>
+  <title>Paim Software | Sites, sistemas e apps sob medida</title>
+  <meta name="description"
+    content="A Paim Software cria sites, sistemas web, aplicativos sob medida, design e marketing para o seu negócio atrair mais clientes e vender mais. Peça seu orçamento pelo WhatsApp." />
+  <meta name="theme-color" content="#0B1F44" />
 
-    <link rel="stylesheet" href="css/extends.css">
-    <link rel="stylesheet" href="css/globals.css">
-    <link rel="stylesheet" href="css/variables.css">
-    <link rel="stylesheet" href="css/Components/skills.css">
-    <link rel="stylesheet" href="css/Components/projects.css">
-    <link rel="stylesheet" href="css/Components/navbar.css">
-    <link rel="stylesheet" href="css/Components/header.css">
-    <link rel="stylesheet" href="css/Components/footer.css">
-    <link rel="stylesheet" href="css/Components/about.css">
-    
-    <link rel="preconnect" href="https://fonts.googleapis.com" />
-    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
-    <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;700&display=swap" rel="stylesheet" />
+  <!-- Compartilhamento (WhatsApp, LinkedIn, Instagram, Facebook) -->
+  <meta property="og:type" content="website" />
+  <meta property="og:locale" content="pt_BR" />
+  <meta property="og:site_name" content="Paim Software" />
+  <meta property="og:title" content="Paim Software | Tecnologia que conecta, soluções que impulsionam" />
+  <meta property="og:description"
+    content="Sites, sistemas web, apps sob medida, design e marketing para o seu negócio crescer." />
+  <meta property="og:image" content="assets/brand/og-image.png" />
+  <meta name="twitter:card" content="summary_large_image" />
 
+  <link rel="icon" href="assets/brand/simbolo.svg" type="image/svg+xml" />
+  <link rel="apple-touch-icon" href="assets/brand/apple-touch-icon.png" />
+
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet" />
+
+  <link rel="stylesheet" href="css/style.css" />
 </head>
 
 <body>
-    <!-- navbar -->
-    <nav class="navbar">
-        <div class="navbar__content max-width mb-0">
-          <a href="/">
-            <!-- <img src="img/JVSilva.jpg" class="log" alt="João Victor Silva" /> -->
-            <h2 id="log">JVSilva</h2>
-          </a>
-          <ul class="navbar__links">
-            <li><a href="#header">Início</a></li>
-            <li><a href="#about">Sobre</a></li>
-            <li><a href="#skills">Habilidades</a></li>
-            <li><a href="#projects">Projetos</a></li>
-            <li><a href="#footer">Contato</a></li>
-          </ul>
-          <div class="navbar__mobile">
-            <img src="assets/menu.svg" alt="menu" class="burguer" />
-            <ul class="mobile__links">
-              <li><a href="#header">Início</a></li>
-              <li><a href="#about">Sobre</a></li>
-              <li><a href="#skills">Habilidades</a></li>
-              <li><a href="#projects">Projetos</a></li>
-              <li><a href="#footer">Contato</a></li>
-            </ul>
-          </div>
-        </div>
+  <!-- Ícones (lineares, no estilo da identidade) -->
+  <svg width="0" height="0" style="position:absolute" aria-hidden="true">
+    <defs>
+      <symbol id="i-whatsapp" viewBox="0 0 24 24"><path d="M7.9 20A9 9 0 1 0 4 16.1L2 22Z"/></symbol>
+      <symbol id="i-arrow" viewBox="0 0 24 24"><path d="M5 12h14"/><path d="m12 5 7 7-7 7"/></symbol>
+      <symbol id="i-check" viewBox="0 0 24 24"><path d="M20 6 9 17l-5-5"/></symbol>
+      <symbol id="i-monitor" viewBox="0 0 24 24"><rect width="20" height="14" x="2" y="3" rx="2"/><path d="M8 21h8"/><path d="M12 17v4"/></symbol>
+      <symbol id="i-dashboard" viewBox="0 0 24 24"><rect width="7" height="9" x="3" y="3" rx="1"/><rect width="7" height="5" x="14" y="3" rx="1"/><rect width="7" height="9" x="14" y="12" rx="1"/><rect width="7" height="5" x="3" y="16" rx="1"/></symbol>
+      <symbol id="i-phone" viewBox="0 0 24 24"><rect width="14" height="20" x="5" y="2" rx="2"/><path d="M12 18h.01"/></symbol>
+      <symbol id="i-layers" viewBox="0 0 24 24"><path d="m12 2 10 5-10 5L2 7z"/><path d="m2 17 10 5 10-5"/><path d="m2 12 10 5 10-5"/></symbol>
+      <symbol id="i-megaphone" viewBox="0 0 24 24"><path d="m3 11 18-5v12L3 14v-3z"/><path d="M11.6 16.8a3 3 0 1 1-5.8-1.6"/></symbol>
+      <symbol id="i-wrench" viewBox="0 0 24 24"><path d="M14.7 6.3a1 1 0 0 0 0 1.4l1.6 1.6a1 1 0 0 0 1.4 0l3.77-3.77a6 6 0 0 1-7.94 7.94l-6.91 6.91a2.12 2.12 0 0 1-3-3l6.91-6.91a6 6 0 0 1 7.94-7.94l-3.76 3.76z"/></symbol>
+      <symbol id="i-shield" viewBox="0 0 24 24"><path d="M20 13c0 5-3.5 7.5-7.66 8.95a1 1 0 0 1-.67-.01C7.5 20.5 4 18 4 13V6a1 1 0 0 1 1-1c2 0 4.5-1.2 6.24-2.72a1.17 1.17 0 0 1 1.52 0C14.51 3.81 17 5 19 5a1 1 0 0 1 1 1z"/><path d="m9 12 2 2 4-4"/></symbol>
+      <symbol id="i-zap" viewBox="0 0 24 24"><path d="M13 2 3 14h9l-1 8 10-12h-9l1-8z"/></symbol>
+      <symbol id="i-chat" viewBox="0 0 24 24"><path d="M21 15a2 2 0 0 1-2 2H7l-4 4V5a2 2 0 0 1 2-2h14a2 2 0 0 1 2 2z"/><path d="M8 9h8"/><path d="M8 13h5"/></symbol>
+      <symbol id="i-mail" viewBox="0 0 24 24"><rect width="20" height="16" x="2" y="4" rx="2"/><path d="m22 7-8.97 5.7a1.94 1.94 0 0 1-2.06 0L2 7"/></symbol>
+      <symbol id="i-instagram" viewBox="0 0 24 24"><rect width="20" height="20" x="2" y="2" rx="5"/><path d="M16 11.37A4 4 0 1 1 12.63 8 4 4 0 0 1 16 11.37z"/><path d="M17.5 6.5h.01"/></symbol>
+      <symbol id="i-linkedin" viewBox="0 0 24 24"><path d="M16 8a6 6 0 0 1 6 6v7h-4v-7a2 2 0 0 0-2-2 2 2 0 0 0-2 2v7h-4v-7a6 6 0 0 1 6-6z"/><rect width="4" height="12" x="2" y="9"/><circle cx="4" cy="4" r="2"/></symbol>
+      <symbol id="i-facebook" viewBox="0 0 24 24"><path d="M18 2h-3a5 5 0 0 0-5 5v3H7v4h3v8h4v-8h3l1-4h-4V7a1 1 0 0 1 1-1h3z"/></symbol>
+      <symbol id="i-github" viewBox="0 0 24 24"><path d="M15 22v-4a4.8 4.8 0 0 0-1-3.5c3 0 6-2 6-5.5.08-1.25-.27-2.48-1-3.5.28-1.15.28-2.35 0-3.5 0 0-1 0-3 1.5-2.64-.5-5.36-.5-8 0C6 2 5 2 5 2c-.3 1.15-.3 2.35 0 3.5A5.4 5.4 0 0 0 4 9c0 3.5 3 5.5 6 5.5-.39.49-.68 1.05-.85 1.65-.17.6-.22 1.23-.15 1.85v4"/><path d="M9 18c-4.51 2-5-2-7-2"/></symbol>
+      <symbol id="i-menu" viewBox="0 0 24 24"><path d="M4 6h16"/><path d="M4 12h16"/><path d="M4 18h16"/></symbol>
+      <symbol id="i-close" viewBox="0 0 24 24"><path d="M18 6 6 18"/><path d="m6 6 12 12"/></symbol>
+    </defs>
+  </svg>
+
+  <a class="skip-link" href="#conteudo">Pular para o conteúdo</a>
+
+  <!-- Navegação -->
+  <header class="navbar" id="topo">
+    <div class="container navbar__inner">
+      <a href="#inicio" class="brand" aria-label="Paim Software, voltar ao início">
+        <img src="assets/brand/simbolo-branco.svg" alt="" class="brand__symbol brand__symbol--light" width="30" height="36" />
+        <img src="assets/brand/simbolo.svg" alt="" class="brand__symbol brand__symbol--dark" width="30" height="36" />
+        <span class="brand__name"><strong>Paim</strong> <span>Software</span></span>
+      </a>
+
+      <nav class="navbar__nav" id="menu" aria-label="Principal">
+        <ul>
+          <li><a href="#servicos">Serviços</a></li>
+          <li><a href="#como-funciona">Como funciona</a></li>
+          <li><a href="#projetos">Projetos</a></li>
+          <li><a href="#sobre">Sobre nós</a></li>
+          <li><a href="#contato">Contato</a></li>
+        </ul>
+        <a class="btn btn--primary btn--sm js-whatsapp" href="https://wa.me/5571988206605" target="_blank" rel="noopener">
+          Pedir orçamento
+        </a>
       </nav>
 
-    <!-- header -->
-    <header id="header" class="max-width">
-        <div class="header__left">
-            <h1>Olá! Sou João Victor Silva Desenvolvedor Fullstack</h1>
-            <p>
-                Desenvolvedor web full-stack com vasta experiência em desenvolvimento
-                de aplicações web escaláveis e responsivas. Sou apaixonado por criar
-                soluções tecnológicas que resolvem problemas reais e que agregam valor
-                aos usuários.
-            </p>
-            <a href="https://docs.google.com/document/d/17Sx42OnJsOmk4pwyAJoYbm9HE8A2EcSL/edit?usp=sharing&ouid=117052793431055236074&rtpof=true&sd=true" class="btn btn-primary">CV</a>
-        </div>
-        <div class="header__right">
-            <div class="header__image">
-                <img src="img/JoãoVictor.jpeg" alt="João Victor Silva" class="lucas" />
-                <img src="assets/abstract.svg" alt="background" class="background" />
-            </div>
-        </div>
-    </header>
+      <button class="navbar__toggle" type="button" aria-controls="menu" aria-expanded="false" aria-label="Abrir menu">
+        <svg class="icon icon--open"><use href="#i-menu" /></svg>
+        <svg class="icon icon--close"><use href="#i-close" /></svg>
+      </button>
+    </div>
+  </header>
 
-    <!-- Sobre -->
-    <section id="about" class="about max-width">
-        <div class="about__left">
-            <h2 class="secondary-title">Além do código: quem sou eu?</h2>
-            <p>
-                Que tal se conectar comigo nas redes sociais abaixo e saber mais sobre
-                meu trabalho?
-            </p>
-            <ul>
-                <li>
-                    <a href="https://www.instagram.com/ojoao_medeiros/"><img src="img/Icones/icons8-instagram-48.png"
-                            alt="Instagram" /></a>
-                </li>
-                <li>
-                    <a href="https://www.linkedin.com/in/jo%C3%A3o-victor-silva-588131197/"><img
-                            src="img/Icones/icons8-linkedin-48.png" alt="Linkedin" /></a>
-                </li>
-                <li>
-                    <a href="https://www.facebook.com/profile.php?id=100072081176610"><img
-                            src="img/Icones/icons8-facebook-48.png" alt="Facebook" /></a>
-                </li>
-                <li>
-                    <a href="https://github.com/jvpaim"><img src="img/Icones/icons8-github-48.png" alt="Github" /></a>
-                </li>
-            </ul>
+  <main id="conteudo">
+    <!-- Hero -->
+    <section class="hero" id="inicio">
+      <div class="container hero__inner">
+        <div class="hero__text">
+          <p class="eyebrow">Sites · Sistemas · Apps · Design · Marketing</p>
+          <h1>Tecnologia que conecta, soluções que <span class="accent">impulsionam</span>.</h1>
+          <p class="hero__lead">
+            Criamos sites, sistemas e aplicativos sob medida para o seu negócio atrair mais clientes,
+            ganhar tempo e vender mais. Você conta o que precisa, a gente cuida da parte técnica.
+          </p>
+          <div class="hero__actions">
+            <a class="btn btn--primary js-whatsapp" href="https://wa.me/5571988206605" target="_blank" rel="noopener">
+              <svg class="icon"><use href="#i-whatsapp" /></svg>
+              Pedir orçamento no WhatsApp
+            </a>
+            <a class="btn btn--ghost" href="#projetos">
+              Ver nossos projetos
+              <svg class="icon"><use href="#i-arrow" /></svg>
+            </a>
+          </div>
+          <ul class="hero__proof">
+            <li><svg class="icon"><use href="#i-check" /></svg>Atendimento direto com quem desenvolve</li>
+            <li><svg class="icon"><use href="#i-check" /></svg>Projeto feito para o seu negócio</li>
+            <li><svg class="icon"><use href="#i-check" /></svg>Suporte depois da entrega</li>
+          </ul>
         </div>
-        <div class="about__right">
-            <h3 class="tertiary-title mb-m">
-                Desenvolvedor fullstack apaixonado por tecnologia e soluções criativas
-            </h3>
-            <p>
-                Possuo formação técnica em Desenvolvimento de Sistemas pelo Senai Cimatec, acompanhei uma turma de
-                Ciências da Computação até o terceiro semestre na Unijorge e atualmente curso Análise e Desenvolvimento
-                de Sistemas na UCSAL. Tenho conhecimento sólido em tecnologias como C#, Java, Javascript, Node.js e SQL,
-                permitindo criar soluções robustas e escaláveis para atender às necessidades dos clientes. Estou
-                comprometido em manter-me atualizado e contribuir positivamente em projetos desafiadores.
-            </p>
+
+        <div class="hero__visual" aria-hidden="true">
+          <div class="mockup">
+            <div class="mockup__bar"><span></span><span></span><span></span></div>
+            <div class="mockup__body">
+              <img src="assets/brand/simbolo-branco.svg" alt="" class="mockup__logo" />
+              <div class="mockup__lines">
+                <i style="width:70%"></i><i style="width:90%"></i><i style="width:55%"></i>
+              </div>
+              <div class="mockup__cards"><i></i><i></i><i></i></div>
+            </div>
+          </div>
+          <div class="float-card float-card--a">
+            <svg class="icon"><use href="#i-zap" /></svg>
+            <span>Site rápido<br /><small>em qualquer tela</small></span>
+          </div>
+          <div class="float-card float-card--b">
+            <svg class="icon"><use href="#i-dashboard" /></svg>
+            <span>Sistema sob medida<br /><small>para a sua rotina</small></span>
+          </div>
         </div>
+      </div>
     </section>
 
-    <!-- habilidades -->
-    <section id="skills" class="skills">
-        <div class="skills__content max-width">
-            <h2 class="tertiary-title">Minha caixinha de ferramentas</h2>
-            <p class="description">
-                Descubra as habilidades e ferramentas que domino e que me permitem
-                criar soluções criativas e funcionais para meus clientes.
-            </p>
-            <ul>
-                <li class="skills__item">
-                    <div class="image-container">
-                        <img src="assets/notebook.png" alt="Desenvolvimento Web" />
-                    </div>
-                    <h3>Desenvolvimento Web</h3>
-                    <p>
-                        Experiência em desenvolvimento fullstack com foco em tecnologias
-                        modernas.
-                    </p>
-                </li>
-                <li class="skills__item">
-                    <div class="image-container">
-                        <img src="assets/colors.png" alt="Web Design" />
-                    </div>
-                    <h3>Web Design</h3>
-                    <p>
-                        Habilidade em criar layouts modernos e responsivos, com foco na
-                        experiência do usuário.
-                    </p>
-                </li>
-                <li class="skills__item">
-                    <div class="image-container">
-                        <img src="assets/phone.png" alt="UX/UI Design" />
-                    </div>
-                    <h3>UX/UI Design</h3>
-                    <p>
-                        Conhecimentos em design de interface e experiência do usuário
-                        visualmente atraentes e intuitivas.
-                    </p>
-                </li>
-                <li class="skills__item">
-                    <div class="image-container">
-                        <img src="assets/files.png" alt="Gerenciamentos de versões" />
-                    </div>
-                    <h3>Gerenciamentos de versões</h3>
-                    <p>
-                        Experiência em ferramentas de gerenciamento de versão para
-                        controle de projetos.
-                    </p>
-                </li>
-            </ul>
+    <!-- Serviços -->
+    <section class="section" id="servicos">
+      <div class="container">
+        <div class="section__head">
+          <p class="eyebrow">Nossas soluções</p>
+          <h2>O que fazemos pelo seu negócio</h2>
+          <p>Do primeiro site ao sistema completo, entregamos tecnologia que resolve um problema real e traz resultado.</p>
         </div>
+
+        <ul class="services">
+          <li class="service">
+            <div class="service__icon"><svg class="icon"><use href="#i-monitor" /></svg></div>
+            <h3>Sites e landing pages</h3>
+            <p>Sua empresa encontrada no Google e apresentada do jeito certo, em qualquer tela.</p>
+            <ul class="checklist">
+              <li><svg class="icon"><use href="#i-check" /></svg>Design moderno</li>
+              <li><svg class="icon"><use href="#i-check" /></svg>Rápido e responsivo</li>
+              <li><svg class="icon"><use href="#i-check" /></svg>Otimizado para o Google</li>
+            </ul>
+          </li>
+          <li class="service">
+            <div class="service__icon"><svg class="icon"><use href="#i-dashboard" /></svg></div>
+            <h3>Sistemas web</h3>
+            <p>Clientes, estoque, agendamentos e vendas num só lugar, pensado para a sua rotina.</p>
+            <ul class="checklist">
+              <li><svg class="icon"><use href="#i-check" /></svg>Painel de gestão</li>
+              <li><svg class="icon"><use href="#i-check" /></svg>Acesso de qualquer lugar</li>
+              <li><svg class="icon"><use href="#i-check" /></svg>Relatórios para decidir melhor</li>
+            </ul>
+          </li>
+          <li class="service">
+            <div class="service__icon"><svg class="icon"><use href="#i-phone" /></svg></div>
+            <h3>Apps sob medida</h3>
+            <p>O seu serviço no celular do cliente, com a sua marca e do jeito que o seu negócio funciona.</p>
+            <ul class="checklist">
+              <li><svg class="icon"><use href="#i-check" /></svg>Para celular e tablet</li>
+              <li><svg class="icon"><use href="#i-check" /></svg>Integração com o seu sistema</li>
+              <li><svg class="icon"><use href="#i-check" /></svg>Fácil de usar</li>
+            </ul>
+          </li>
+          <li class="service">
+            <div class="service__icon"><svg class="icon"><use href="#i-layers" /></svg></div>
+            <h3>Design</h3>
+            <p>Identidade visual, telas e materiais que passam confiança antes mesmo da primeira conversa.</p>
+            <ul class="checklist">
+              <li><svg class="icon"><use href="#i-check" /></svg>Logo e identidade visual</li>
+              <li><svg class="icon"><use href="#i-check" /></svg>Design de interfaces (UI/UX)</li>
+              <li><svg class="icon"><use href="#i-check" /></svg>Materiais para redes sociais</li>
+            </ul>
+          </li>
+          <li class="service">
+            <div class="service__icon"><svg class="icon"><use href="#i-megaphone" /></svg></div>
+            <h3>Marketing digital</h3>
+            <p>Presença nas redes e conteúdo pensado para trazer clientes, não só curtidas.</p>
+            <ul class="checklist">
+              <li><svg class="icon"><use href="#i-check" /></svg>Posts e artes</li>
+              <li><svg class="icon"><use href="#i-check" /></svg>Estratégia de conteúdo</li>
+              <li><svg class="icon"><use href="#i-check" /></svg>Gestão de redes sociais</li>
+            </ul>
+          </li>
+          <li class="service">
+            <div class="service__icon"><svg class="icon"><use href="#i-wrench" /></svg></div>
+            <h3>Suporte e manutenção</h3>
+            <p>Seu site ou sistema sempre no ar, atualizado e seguro, com alguém de confiança por perto.</p>
+            <ul class="checklist">
+              <li><svg class="icon"><use href="#i-check" /></svg>Correções e melhorias</li>
+              <li><svg class="icon"><use href="#i-check" /></svg>Backup e segurança</li>
+              <li><svg class="icon"><use href="#i-check" /></svg>Domínio e hospedagem</li>
+            </ul>
+          </li>
+        </ul>
+      </div>
+    </section>
+
+    <!-- Como funciona -->
+    <section class="section section--tint" id="como-funciona">
+      <div class="container">
+        <div class="section__head">
+          <p class="eyebrow">Como funciona</p>
+          <h2>Simples do começo ao fim</h2>
+          <p>Sem termos técnicos e sem surpresas. Você sabe o que vai receber, quando e quanto vai custar.</p>
+        </div>
+
+        <ol class="steps">
+          <li class="step">
+            <span class="step__num">01</span>
+            <h3>Conversa</h3>
+            <p>Você conta pelo WhatsApp o que precisa e qual resultado quer alcançar.</p>
+          </li>
+          <li class="step">
+            <span class="step__num">02</span>
+            <h3>Proposta</h3>
+            <p>Enviamos escopo, prazo e valor por escrito, de forma clara.</p>
+          </li>
+          <li class="step">
+            <span class="step__num">03</span>
+            <h3>Desenvolvimento</h3>
+            <p>Você acompanha cada etapa e aprova antes de seguirmos.</p>
+          </li>
+          <li class="step">
+            <span class="step__num">04</span>
+            <h3>Entrega e suporte</h3>
+            <p>Publicamos, mostramos como usar e continuamos por perto.</p>
+          </li>
+        </ol>
+      </div>
     </section>
 
     <!-- Projetos -->
-    <section id="projects" class="projects max-width">
-        <div class="projects__content">
-            <h2 class="secondary-title">Projetos em Destaque</h2>
-            <p>
-                De ideias abstratas a projetos bem-sucedidos, aqui estão alguns dos
-                meus trabalhos mais recentes
-            </p>
+    <section class="section" id="projetos">
+      <div class="container">
+        <div class="section__head">
+          <p class="eyebrow">Projetos</p>
+          <h2>O que já construímos</h2>
+          <p>Alguns sistemas, sites e ferramentas que mostram como trabalhamos.</p>
         </div>
-        <ul>
-            <li>
-                <div class="image">
-                    <img src="img/imgProjetos/Acad.png" alt="Academia" />
 
-                </div>
-                <div class="projects__info">
-                    <h3 class="tertiary-title">
-                        Sistema web da academia Fitness Gym.
-                    </h3>
-                    <p>
-                        Sistema web desenvolvido como atividade em sala, com funcionalidades como cadastro de usuários,
-                        indica horário de funcionamento da academia, uma página de contato, uma página falando sobre a
-                        academia e acompanhamento dos alunos cadastrados.
-
-                    </p>
-                    <a href="https://github.com/jvpaim/clinicaCadastrar">Leia mais &rarr;</a>
-                </div>
-            </li>
-            <li class="projects__reversed-list">
-                <div class="image">
-                    <img src="img/imgProjetos/Bmw.png" alt="BMW" />
-                </div>
-                <div class="projects__info">
-                    <h3 class="tertiary-title">
-                        Sistema web da BMW.
-                    </h3>
-                    <p>
-                        Sistema web desenvolvido como atividade em sala, com funcionalidades como cadastro de usuários e
-                        informações do produto.
-                    </p>
-                    <a href="https://github.com/jvpaim/PagBmwSimples">Leia mais &rarr;</a>
-                </div>
-            </li>
-            <li>
-                <div class="image">
-                    <img src="img/imgProjetos/Iphone.png" alt="Apple" />
-                </div>
-                <div class="projects__info">
-                    <h3 class="tertiary-title">
-                        Site da Apple
-                    </h3>
-                    <p>
-                        Site desenvolvido em ambiente escolar com o objetivo de apresentar uma variedade de produtos e
-                        facilitar o cadastro de clientes interessados. Oferecemos uma experiência intuitiva e eficiente
-                        para explorar nossa seleção de produtos enquanto simplificamos o processo de registro para
-                        clientes em potencial.
-                    </p>
-                    <a href="https://github.com/jvpaim/ProjetoFinalPW">Leia mais &rarr;</a>
-                </div>
-            </li>
-            <li class="projects__reversed-list">
-                <div class="image">
-                    <img src="img/imgProjetos/Cep.png" alt="Cep" />
-                </div>
-                <div class="projects__info">
-                    <h3 class="tertiary-title">
-                        API buscar Cep.
-                    </h3>
-                    <p>
-                        Desenvolvida como projeto pessoal para aprimorar habilidades, nossa API de busca de CEP oferece
-                        uma maneira eficiente e prática de acessar informações detalhadas de endereços.
-                    </p>
-                    <a href="https://github.com/jvpaim/ApiCep">Leia mais &rarr;</a>
-                </div>
-            </li>
-            <li>
-                <div class="image">
-                    <img src="img/imgProjetos/Relogio.png" alt="Relogio" />
-                </div>
-                <div class="projects__info">
-                    <h3 class="tertiary-title">
-                        Relogio
-                    </h3>
-                    <p>
-                        Criado como um projeto pessoal para aprimorar minhas habilidades, o nosso aplicativo de relógio
-                        oferece uma maneira elegante e funcional de acompanhar o tempo.
-                    </p>
-                    <a href="https://github.com/jvpaim/Relogio">Leia mais &rarr;</a>
-                </div>
-            </li>
+        <ul class="projects">
+          <li class="project">
+            <img src="img/projetos/academia.webp" alt="Tela do sistema web da academia Fitness Gym" loading="lazy" width="1200" height="675" />
+            <div class="project__body">
+              <span class="tag">Sistema web</span>
+              <h3>Academia Fitness Gym</h3>
+              <p>Cadastro e acompanhamento de alunos, horários de funcionamento e página de contato em um só sistema.</p>
+              <a href="https://github.com/jvpaim/clinicaCadastrar" target="_blank" rel="noopener" class="link">Ver no GitHub <svg class="icon"><use href="#i-arrow" /></svg></a>
+            </div>
+          </li>
+          <li class="project">
+            <img src="img/projetos/apple.webp" alt="Página inicial do site de produtos Apple" loading="lazy" width="1200" height="675" />
+            <div class="project__body">
+              <span class="tag">Site de produtos</span>
+              <h3>Vitrine de produtos Apple</h3>
+              <p>Catálogo para apresentar produtos e captar o cadastro de clientes interessados de forma simples.</p>
+              <a href="https://github.com/jvpaim/ProjetoFinalPW" target="_blank" rel="noopener" class="link">Ver no GitHub <svg class="icon"><use href="#i-arrow" /></svg></a>
+            </div>
+          </li>
+          <li class="project">
+            <img src="img/projetos/bmw.webp" alt="Página do sistema web da BMW" loading="lazy" width="1200" height="675" />
+            <div class="project__body">
+              <span class="tag">Sistema web</span>
+              <h3>Concessionária BMW</h3>
+              <p>Apresentação de veículos com informações de produto e cadastro de clientes.</p>
+              <a href="https://github.com/jvpaim/PagBmwSimples" target="_blank" rel="noopener" class="link">Ver no GitHub <svg class="icon"><use href="#i-arrow" /></svg></a>
+            </div>
+          </li>
+          <li class="project">
+            <img src="img/projetos/api-cep.webp" alt="Tela da aplicação de busca de CEP" loading="lazy" width="1200" height="675" />
+            <div class="project__body">
+              <span class="tag">Integração / API</span>
+              <h3>Busca de CEP</h3>
+              <p>Consulta automática de endereços pelo CEP, o tipo de integração que agiliza cadastros e entregas.</p>
+              <a href="https://github.com/jvpaim/ApiCep" target="_blank" rel="noopener" class="link">Ver no GitHub <svg class="icon"><use href="#i-arrow" /></svg></a>
+            </div>
+          </li>
+          <li class="project">
+            <img src="img/projetos/relogio.webp" alt="Tela do aplicativo de relógio" loading="lazy" width="1200" height="675" />
+            <div class="project__body">
+              <span class="tag">Aplicação web</span>
+              <h3>Relógio digital</h3>
+              <p>Aplicação leve e elegante para acompanhar o tempo, com atualização em tempo real.</p>
+              <a href="https://github.com/jvpaim/Relogio" target="_blank" rel="noopener" class="link">Ver no GitHub <svg class="icon"><use href="#i-arrow" /></svg></a>
+            </div>
+          </li>
+          <li class="project project--cta">
+            <div class="project__body">
+              <h3>O próximo pode ser o seu</h3>
+              <p>Conte a sua ideia e mostramos como ela pode virar um site, sistema ou app.</p>
+              <a class="btn btn--primary js-whatsapp" href="https://wa.me/5571988206605" target="_blank" rel="noopener">
+                <svg class="icon"><use href="#i-whatsapp" /></svg>
+                Falar com a gente
+              </a>
+            </div>
+          </li>
         </ul>
+      </div>
     </section>
 
-    <!-- Footer -->
-    <footer id="footer">
-        <div class="footer__content max-width mb-0">
-          <h2 class="tertiary-title mb-s">Vamos conversar?</h2>
-          <p class="mb-m">
-            Ficarei feliz em saber mais sobre seus projetos e como podemos
-            trabalhar juntos para torná-los realidade.
-          </p>
-          <div class="footer__contact mb-m">
-            <span class="mb-m">jvmpsilva@gmail.com</span>
-            <span>71 9 8820-6605</span>
+    <!-- Sobre -->
+    <section class="section section--tint" id="sobre">
+      <div class="container about">
+        <div class="about__photo">
+          <img src="img/joao-victor.webp" alt="João Victor, fundador da Paim Software" loading="lazy" width="800" height="800" />
+          <div class="about__badge">
+            <strong>João Victor</strong>
+            <span>Fundador e desenvolvedor</span>
           </div>
-          <ul class="mb-l">
+        </div>
+
+        <div class="about__text">
+          <p class="eyebrow">Nossa história</p>
+          <h2>Começou com um sistema para o meu pai</h2>
+          <p>
+            A Paim Software nasceu quando criamos um sistema para organizar o negócio da família.
+            Ver de perto como a tecnologia certa simplifica a rotina e ajuda um negócio a crescer virou o nosso
+            propósito: levar esse mesmo resultado para outros empreendedores.
+          </p>
+          <p>
+            À frente da empresa está João Victor, técnico em Desenvolvimento de Sistemas pelo Senai Cimatec e
+            estudante de Análise e Desenvolvimento de Sistemas na UCSAL, com experiência em C#, Java, JavaScript,
+            Node.js e SQL.
+          </p>
+
+          <ul class="pillars">
             <li>
-                <a href="https://www.instagram.com/ojoao_medeiros/"><img src="img/Icones/icons8-instagram-48.png"
-                        alt="Instagram" /></a>
+              <svg class="icon"><use href="#i-shield" /></svg>
+              <div><strong>Confiança</strong><span>Segurança e profissionalismo em cada entrega.</span></div>
             </li>
             <li>
-                <a href="https://www.linkedin.com/in/jo%C3%A3o-victor-silva-588131197/"><img
-                        src="img/Icones/icons8-linkedin-48.png" alt="Linkedin" /></a>
+              <svg class="icon"><use href="#i-zap" /></svg>
+              <div><strong>Tecnologia</strong><span>Ferramentas modernas, nuvem e inovação a seu favor.</span></div>
             </li>
             <li>
-                <a href="https://www.facebook.com/profile.php?id=100072081176610"><img
-                        src="img/Icones/icons8-facebook-48.png" alt="Facebook" /></a>
-            </li>
-            <li>
-                <a href="https://github.com/jvpaim"><img src="img/Icones/icons8-github-48.png" alt="Github" /></a>
+              <svg class="icon"><use href="#i-chat" /></svg>
+              <div><strong>Clareza</strong><span>Soluções complexas explicadas de forma simples.</span></div>
             </li>
           </ul>
-          <p class="footer__copyright">
-            © 2023 João Victor Medeiros Paim da Silva. Todos os direitos reservados.
-          </p>
         </div>
-      </footer>
+      </div>
+    </section>
 
-    <script src="js/scripty .js"></script>
+    <!-- Contato -->
+    <section class="contact" id="contato">
+      <div class="container contact__inner">
+        <div class="contact__text">
+          <p class="eyebrow eyebrow--light">Vamos conversar?</p>
+          <h2>Vamos transformar sua ideia em uma solução real</h2>
+          <p>Mande uma mensagem contando o que você precisa. Respondemos com os próximos passos e um orçamento sem compromisso.</p>
+          <a class="btn btn--primary btn--lg js-whatsapp" href="https://wa.me/5571988206605" target="_blank" rel="noopener">
+            <svg class="icon"><use href="#i-whatsapp" /></svg>
+            Chamar no WhatsApp
+          </a>
+        </div>
+
+        <ul class="contact__list">
+          <li>
+            <a class="js-whatsapp" href="https://wa.me/5571988206605" target="_blank" rel="noopener">
+              <svg class="icon"><use href="#i-whatsapp" /></svg>
+              <span><small>WhatsApp</small>(71) 98820-6605</span>
+            </a>
+          </li>
+          <li>
+            <a href="mailto:jvmpsilva@gmail.com?subject=Or%C3%A7amento%20-%20Paim%20Software">
+              <svg class="icon"><use href="#i-mail" /></svg>
+              <span><small>E-mail</small>jvmpsilva@gmail.com</span>
+            </a>
+          </li>
+          <li>
+            <a href="https://www.instagram.com/ojoao_medeiros/" target="_blank" rel="noopener">
+              <svg class="icon"><use href="#i-instagram" /></svg>
+              <span><small>Instagram</small>@ojoao_medeiros</span>
+            </a>
+          </li>
+          <li>
+            <a href="https://www.linkedin.com/in/jo%C3%A3o-victor-silva-588131197/" target="_blank" rel="noopener">
+              <svg class="icon"><use href="#i-linkedin" /></svg>
+              <span><small>LinkedIn</small>João Victor Silva</span>
+            </a>
+          </li>
+        </ul>
+      </div>
+    </section>
+  </main>
+
+  <footer class="footer">
+    <div class="container footer__inner">
+      <div class="footer__brand">
+        <span class="brand">
+          <img src="assets/brand/simbolo-branco.svg" alt="" class="brand__symbol" width="26" height="31" />
+          <span class="brand__name"><strong>Paim</strong> <span>Software</span></span>
+        </span>
+        <p>Tecnologia que conecta, soluções que impulsionam.</p>
+      </div>
+      <ul class="footer__social" aria-label="Redes sociais">
+        <li><a href="https://www.instagram.com/ojoao_medeiros/" target="_blank" rel="noopener" aria-label="Instagram"><svg class="icon"><use href="#i-instagram" /></svg></a></li>
+        <li><a href="https://www.linkedin.com/in/jo%C3%A3o-victor-silva-588131197/" target="_blank" rel="noopener" aria-label="LinkedIn"><svg class="icon"><use href="#i-linkedin" /></svg></a></li>
+        <li><a href="https://www.facebook.com/profile.php?id=100072081176610" target="_blank" rel="noopener" aria-label="Facebook"><svg class="icon"><use href="#i-facebook" /></svg></a></li>
+        <li><a href="https://github.com/jvpaim" target="_blank" rel="noopener" aria-label="GitHub"><svg class="icon"><use href="#i-github" /></svg></a></li>
+      </ul>
+      <p class="footer__copy">© <span id="ano">2026</span> Paim Software. Todos os direitos reservados.</p>
+    </div>
+  </footer>
+
+  <!-- Botão flutuante de WhatsApp -->
+  <a class="whatsapp-float js-whatsapp" href="https://wa.me/5571988206605" target="_blank" rel="noopener" aria-label="Pedir orçamento no WhatsApp">
+    <svg class="icon"><use href="#i-whatsapp" /></svg>
+  </a>
+
+  <script src="js/main.js"></script>
 </body>
 
 </html>
